@@ -15,9 +15,9 @@
 2. **Wipe**:
    - `Dalvik / ART Cache`
    - `Cache`
-   - `Data` (for clean flash)
+   - `Data`
 3. **Flash ROM ZIP**.
 4. If **Vanilla build**:
-   - Flash **GApps** (e.g. NikGapps) after ROM.
+   - Flash **GApps** (e.g. MindTheGapps) after ROM.
 5. Format Data
 6. **Reboot System** and let it settle for one full charge cycle before judging battery/performance.
